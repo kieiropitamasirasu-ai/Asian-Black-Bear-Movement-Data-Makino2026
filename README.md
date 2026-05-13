@@ -14,7 +14,7 @@ The main dataset is provided in `DFforARTICLE.csv`. To protect the privacy of th
 | :--- | :--- | :--- |
 | **x** | Longitude (coarsened to integer) | Degree (WGS84) |
 | **y** | Latitude (coarsened to integer) | Degree (WGS84) |
-| **UD** | Utilization Distribution value from dBBMM | 0–1 |
+| **UD** | Utilization Distribution value from dBBMM | 0–1 (Outside 95% UD, 95% UD (not 75%), 75% UD (not 50%), or 50% UD) |
 | **step** | Step length between consecutive fixes | Meters |
 | **angle** | Turning angle | Radians |
 | **State** | Behavioral state inferred by HMM | Transit, Searching, or Resting |
